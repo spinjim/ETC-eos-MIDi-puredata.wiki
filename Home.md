@@ -8,6 +8,6 @@ An etc lighting console or Nomad system running 2.3 or later (release August 201
 
 the console will need to be configured to receive OSC commands (open sound controls)
 
-A copy of PureData (PD) extended running either on the same computer as your nomad, or a computer on the same network as your lighting console.([https://puredata.info/](https://puredata.info/)
+A copy of PureData (PD) extended running either on the same computer as your nomad, or a computer on the same network as your lighting console.([https://puredata.info/](https://puredata.info/))
 
 a copy of the code here running in PD
